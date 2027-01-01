@@ -5,9 +5,7 @@ title: Home
 
 <section class="about-section">
 
-  <!-- When the photo is added, remove style="grid-column: 1 / -1" below
-       and delete the two comment markers around the photo block. -->
-  <div class="about-text" style="grid-column: 1 / -1">
+  <div class="about-text">
 
     <h3>About</h3>
 
@@ -36,13 +34,11 @@ title: Home
 
   </div>
 
-  <!-- PHOTO
-  <div class="about-photo">
+    <div class="about-photo">
     <figure>
-      <img src="/assets/img/priyanjali.jpg" alt="Priyanjali">
+      <img src="/assets/img/photo.svg" alt="Priyanjali">
     </figure>
   </div>
-  PHOTO -->
 
 </section>
 
