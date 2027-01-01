@@ -1,9 +1,11 @@
 ---
 layout: default
-title: How does the body remember an infection?
+title: Immunological Memory and Vaccination
 ---
 
-### How does the body remember an infection?
+### Immunological Memory and Vaccination
+
+*Class XII Biology, Chapter 7: Human Health and Disease*
 
 When a pathogen enters for the first time, the body needs several days to build a strong response. B lymphocytes make antibodies and T lymphocytes help them or kill infected cells. Some of these cells remain afterwards as memory cells.
 

@@ -1,9 +1,11 @@
 ---
 layout: default
-title: How does DNA copy itself?
+title: Semiconservative Replication of DNA
 ---
 
-### How does DNA copy itself?
+### Semiconservative Replication of DNA
+
+*Class XII Biology, Chapter 5: Molecular Basis of Inheritance*
 
 DNA has two strands held together by base pairs: A with T, and G with C. During replication the strands separate and each one acts as a template for a new partner. Every new molecule therefore has one old strand and one new strand. This is called semiconservative replication, and Meselson and Stahl showed it in 1958 using heavy nitrogen.
 

@@ -1,9 +1,11 @@
 ---
 layout: default
-title: What is a biodiversity hotspot?
+title: Biodiversity Hotspots and the Himalaya
 ---
 
-### What is a biodiversity hotspot?
+### Biodiversity Hotspots and the Himalaya
+
+*Class XII Biology, Chapter 13: Biodiversity and Conservation*
 
 A biodiversity hotspot is a region with many species found nowhere else that has also lost most of its natural habitat. To qualify, it must have at least 1,500 endemic vascular plant species and must have lost at least 70 per cent of its original vegetation.
 

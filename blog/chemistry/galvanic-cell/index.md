@@ -1,9 +1,11 @@
 ---
 layout: default
-title: How does a cell produce electricity?
+title: Galvanic Cells and the Daniell Cell
 ---
 
-### How does a cell produce electricity?
+### Galvanic Cells and the Daniell Cell
+
+*Class XII Chemistry, Chapter 2: Electrochemistry*
 
 In a galvanic cell, oxidation and reduction happen in separate places, so electrons have to travel through a wire. In the Daniell cell, zinc loses electrons at the anode and copper ions gain them at the cathode. Its standard potential is 1.10 volts.
 

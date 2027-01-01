@@ -1,9 +1,11 @@
 ---
 layout: default
-title: How can an aldehyde be told apart from a ketone?
+title: Distinguishing Aldehydes from Ketones
 ---
 
-### How can an aldehyde be told apart from a ketone?
+### Distinguishing Aldehydes from Ketones
+
+*Class XII Chemistry, Chapter 8: Aldehydes, Ketones and Carboxylic Acids*
 
 Both have a carbon and oxygen double bond. An aldehyde has at least one hydrogen on that carbon and a ketone has none. The hydrogen makes aldehydes easy to oxidise to carboxylic acids.
 

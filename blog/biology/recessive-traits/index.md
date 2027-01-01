@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why do some traits skip a generation?
+title: Recessive Inheritance and Carriers
 ---
 
-### Why do some traits skip a generation?
+### Recessive Inheritance and Carriers
+
+*Class XII Biology, Chapter 4: Principles of Inheritance and Variation*
 
 Most genes come in pairs, one copy from each parent. A recessive trait shows only when both copies are the recessive form. A person with one dominant and one recessive copy does not show the trait but can still pass the recessive copy on. Such a person is called a carrier.
 

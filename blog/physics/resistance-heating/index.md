@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why does a wire get hot?
+title: Joule Heating
 ---
 
-### Why does a wire get hot?
+### Joule Heating
+
+*Class XII Physics, Chapter 3: Current Electricity*
 
 Electrons moving through a metal keep colliding with its vibrating ions and pass energy to them. The wire warms up as a result. The heat produced each second is the square of the current multiplied by the resistance.
 

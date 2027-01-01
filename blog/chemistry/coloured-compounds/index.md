@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why are transition metal compounds coloured?
+title: Colour in Transition Metal Compounds
 ---
 
-### Why are transition metal compounds coloured?
+### Colour in Transition Metal Compounds
+
+*Class XII Chemistry, Chapter 4: The d- and f-Block Elements*
 
 In a transition metal ion, the d orbitals do not all have the same energy once ligands surround it. An electron can absorb visible light and jump from a lower d orbital to a higher one. We see the colour that is left after that light is absorbed.
 

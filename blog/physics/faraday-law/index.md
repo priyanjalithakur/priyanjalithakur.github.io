@@ -1,9 +1,11 @@
 ---
 layout: default
-title: How does a moving magnet produce current?
+title: Faraday’s Law and Lenz’s Law
 ---
 
-### How does a moving magnet produce current?
+### Faraday’s Law and Lenz’s Law
+
+*Class XII Physics, Chapter 6: Electromagnetic Induction*
 
 When the magnetic flux through a coil changes, an electromotive force appears in the coil. This is Faraday's law. The faster the change and the more turns in the coil, the larger the effect. A magnet held still inside the coil produces nothing.
 

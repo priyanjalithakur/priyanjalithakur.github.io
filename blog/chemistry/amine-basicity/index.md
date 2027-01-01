@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why are amines basic?
+title: Basicity of Amines
 ---
 
-### Why are amines basic?
+### Basicity of Amines
+
+*Class XII Chemistry, Chapter 9: Amines*
 
 The nitrogen atom in an amine has a lone pair of electrons that it can share with a proton. Alkyl groups push electrons towards nitrogen, so methylamine is a stronger base than ammonia.
 

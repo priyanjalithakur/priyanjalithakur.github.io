@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why does salt melt ice?
+title: Depression of Freezing Point
 ---
 
-### Why does salt melt ice?
+### Depression of Freezing Point
+
+*Class XII Chemistry, Chapter 1: Solutions*
 
 Pure water freezes at 0 °C. When salt dissolves in it, the solvent's vapour pressure falls and the freezing point drops. Ice in contact with salt water therefore melts at temperatures below 0 °C, which is why salt is spread on icy roads.
 

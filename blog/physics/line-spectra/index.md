@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why do atoms give out only certain colours?
+title: Atomic Line Spectra and the Bohr Model
 ---
 
-### Why do atoms give out only certain colours?
+### Atomic Line Spectra and the Bohr Model
+
+*Class XII Physics, Chapter 12: Atoms*
 
 Electrons in an atom can have only certain energies. When an electron drops from a higher level to a lower one, it gives out a photon whose energy is exactly the difference. Only certain differences are possible, so only certain colours appear.
 

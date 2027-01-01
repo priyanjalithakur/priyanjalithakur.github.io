@@ -1,9 +1,11 @@
 ---
 layout: default
-title: How do bacteria make human insulin?
+title: Recombinant Human Insulin
 ---
 
-### How do bacteria make human insulin?
+### Recombinant Human Insulin
+
+*Class XII Biology, Chapter 10: Biotechnology and its Applications*
 
 Insulin for people with diabetes was once taken from the pancreas of cattle and pigs. Insulin has two short chains, A and B, joined by disulphide bonds. In the method developed by Eli Lilly in the early 1980s, DNA for each chain was put into plasmids of *E. coli*, the chains were produced separately, and they were then joined.
 

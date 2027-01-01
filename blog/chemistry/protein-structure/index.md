@@ -1,9 +1,11 @@
 ---
 layout: default
-title: What holds a protein in shape?
+title: Protein Structure and Denaturation
 ---
 
-### What holds a protein in shape?
+### Protein Structure and Denaturation
+
+*Class XII Chemistry, Chapter 10: Biomolecules*
 
 The order of amino acids in a protein is its primary structure. Hydrogen bonds fold parts of the chain into helices and sheets, which is the secondary structure. The whole chain then folds into its tertiary structure, held by hydrogen bonds, ionic attractions, disulphide bonds and hydrophobic interactions.
 

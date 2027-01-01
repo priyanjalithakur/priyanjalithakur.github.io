@@ -1,9 +1,11 @@
 ---
 layout: default
-title: What does a catalyst do?
+title: Catalysis and Activation Energy
 ---
 
-### What does a catalyst do?
+### Catalysis and Activation Energy
+
+*Class XII Chemistry, Chapter 3: Chemical Kinetics*
 
 Molecules must reach a minimum energy, called the activation energy, before they can react. A catalyst provides another path with a lower activation energy, so a larger share of collisions succeed and the reaction goes faster.
 

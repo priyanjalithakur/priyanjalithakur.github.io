@@ -1,9 +1,11 @@
 ---
 layout: default
-title: What is the electromagnetic spectrum?
+title: The Electromagnetic Spectrum
 ---
 
-### What is the electromagnetic spectrum?
+### The Electromagnetic Spectrum
+
+*Class XII Physics, Chapter 8: Electromagnetic Waves*
 
 Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays are the same kind of wave. Each is made of changing electric and magnetic fields, and all travel at about 3 × 10⁸ metres per second in vacuum. They differ only in wavelength and frequency.
 

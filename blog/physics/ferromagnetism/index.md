@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why is iron magnetic?
+title: Ferromagnetism and the Curie Temperature
 ---
 
-### Why is iron magnetic?
+### Ferromagnetism and the Curie Temperature
+
+*Class XII Physics, Chapter 5: Magnetism and Matter*
 
 Atoms of iron behave like tiny magnets. In ferromagnetic materials, neighbouring atoms line up with each other in regions called domains. Normally the domains point in different directions and cancel out. A magnetic field makes them line up, and some of this order can remain after the field is removed.
 

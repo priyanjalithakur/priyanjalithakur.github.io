@@ -1,9 +1,11 @@
 ---
 layout: default
-title: How are sperm and eggs made?
+title: "Gametogenesis: Spermatogenesis and Oogenesis"
 ---
 
-### How are sperm and eggs made?
+### Gametogenesis: Spermatogenesis and Oogenesis
+
+*Class XII Biology, Chapter 2: Human Reproduction*
 
 Both sperm and eggs are made by meiosis, which halves the chromosome number from 46 to 23. In males, each primary spermatocyte gives four sperm, and production continues from puberty onwards. In females, each primary oocyte gives only one egg, because the cytoplasm is divided unequally and the small polar bodies break down.
 

@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why is electricity supplied as AC?
+title: Transformers and Power Transmission
 ---
 
-### Why is electricity supplied as AC?
+### Transformers and Power Transmission
+
+*Class XII Physics, Chapter 7: Alternating Current*
 
 A transformer can raise or lower an alternating voltage easily, because it needs a changing magnetic flux. It does not work with a steady direct current. Power stations raise the voltage for transmission, and transformers near homes lower it again.
 

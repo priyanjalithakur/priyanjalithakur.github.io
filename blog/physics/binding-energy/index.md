@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Where does nuclear energy come from?
+title: Nuclear Binding Energy, Fission and Fusion
 ---
 
-### Where does nuclear energy come from?
+### Nuclear Binding Energy, Fission and Fusion
+
+*Class XII Physics, Chapter 13: Nuclei*
 
 A nucleus has slightly less mass than its separate protons and neutrons. The missing mass corresponds to the binding energy, through E = mc². Binding energy per nucleon is highest for nuclei of medium mass, near iron.
 

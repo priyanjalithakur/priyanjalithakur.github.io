@@ -1,9 +1,11 @@
 ---
 layout: default
-title: What is the photoelectric effect?
+title: The Photoelectric Effect
 ---
 
-### What is the photoelectric effect?
+### The Photoelectric Effect
+
+*Class XII Physics, Chapter 11: Dual Nature of Radiation and Matter*
 
 Light falling on a metal can knock out electrons, but only if its frequency is above a threshold. Below that, even very bright light does nothing. The wave picture of light could not explain this.
 

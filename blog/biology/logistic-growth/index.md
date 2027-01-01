@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why do populations stop growing?
+title: Logistic Growth and Carrying Capacity
 ---
 
-### Why do populations stop growing?
+### Logistic Growth and Carrying Capacity
+
+*Class XII Biology, Chapter 11: Organisms and Populations*
 
 When resources are unlimited, a population grows exponentially and its graph is J shaped. In nature, food and space run out. As the population gets larger, competition increases and growth slows, giving an S shaped curve called logistic growth.
 

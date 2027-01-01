@@ -1,9 +1,11 @@
 ---
 layout: default
-title: What is the difference between SN1 and SN2?
+title: SN1 and SN2 Mechanisms
 ---
 
-### What is the difference between SN1 and SN2?
+### SN1 and SN2 Mechanisms
+
+*Class XII Chemistry, Chapter 6: Haloalkanes and Haloarenes*
 
 Both are reactions in which a nucleophile replaces a halogen. In SN2 this happens in a single step: the nucleophile attacks from the back as the halogen leaves, and the arrangement at the carbon is inverted. In SN1 the halogen leaves first to give a carbocation, which the nucleophile then attacks.
 

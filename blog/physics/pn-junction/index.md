@@ -1,9 +1,11 @@
 ---
 layout: default
-title: What is a p-n junction?
+title: The p-n Junction
 ---
 
-### What is a p-n junction?
+### The p-n Junction
+
+*Class XII Physics, Chapter 14: Semiconductor Electronics*
 
 Pure silicon conducts poorly. Adding a little phosphorus gives extra electrons and makes it n type. Adding boron gives holes and makes it p type. Where the two types meet, electrons and holes combine and leave a thin depletion region with almost no free charges.
 

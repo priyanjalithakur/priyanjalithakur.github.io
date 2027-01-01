@@ -1,9 +1,11 @@
 ---
 layout: default
-title: What is PCR?
+title: The Polymerase Chain Reaction
 ---
 
-### What is PCR?
+### The Polymerase Chain Reaction
+
+*Class XII Biology, Chapter 9: Biotechnology: Principles and Processes*
 
 The polymerase chain reaction makes many copies of a chosen piece of DNA. Each cycle has three steps: heating separates the two strands, cooling lets short primers attach, and a DNA polymerase then extends the primers. The amount of DNA roughly doubles each time, so 30 cycles can give about a billion copies.
 

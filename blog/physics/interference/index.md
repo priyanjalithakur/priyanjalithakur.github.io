@@ -1,9 +1,11 @@
 ---
 layout: default
-title: What does the double slit experiment show?
+title: Interference and Young’s Double Slit Experiment
 ---
 
-### What does the double slit experiment show?
+### Interference and Young’s Double Slit Experiment
+
+*Class XII Physics, Chapter 10: Wave Optics*
 
 When light from one source passes through two narrow slits, bright and dark bands appear on a screen. Where the two waves arrive in step they add up, and where they arrive out of step they cancel. Thomas Young used this in the early 1800s to show that light behaves as a wave.
 

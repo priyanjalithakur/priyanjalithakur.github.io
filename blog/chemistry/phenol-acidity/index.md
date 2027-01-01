@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Why is phenol more acidic than ethanol?
+title: Acidity of Phenols and Alcohols
 ---
 
-### Why is phenol more acidic than ethanol?
+### Acidity of Phenols and Alcohols
+
+*Class XII Chemistry, Chapter 7: Alcohols, Phenols and Ethers*
 
 An acid is stronger when the ion left behind is more stable. When phenol loses a proton it forms the phenoxide ion, whose negative charge is spread over the benzene ring by resonance. In the ethoxide ion the charge stays on the oxygen.
 
