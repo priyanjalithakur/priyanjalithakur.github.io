@@ -1,0 +1,14 @@
+title: Priyanjali
+
+description: Class XII student, medical stream
+
+baseurl: ""
+
+markdown: kramdown
+
+permalink: pretty
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
